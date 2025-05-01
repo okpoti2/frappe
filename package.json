@@ -1,16 +1,13 @@
 {
-  "name": "erpnext",
-  "description": "Open Source ERP System powered by the Frappe Framework",
+  "name": "borisuterp",
+  "description": "Enterprise Resource Planning (ERP) for Borisut Logistics",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/frappe/erpnext.git"
+    "url": "git+https://github.com/okpoti2/BorisutERP.git"
   },
-  "homepage": "https://frappe.io/erpnext",
-  "author": "Frappe Technologies Pvt. Ltd.",
+  "homepage": "https://erp.borisutgroup.com",
+  "author": "Borisut Logistics",
   "license": "GPL-3.0",
-  "bugs": {
-    "url": "https://github.com/frappe/erpnext/issues"
-  },
   "devDependencies": {},
   "dependencies": {
     "onscan.js": "^1.5.2"
