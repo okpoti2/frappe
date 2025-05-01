@@ -1,4 +1,4 @@
-app_name = "borisuterp"
+app_name = "erpnext"
 app_title = "BorisutERP"
 app_publisher = "Borisut Logistics"
 app_description = """Enterprise Resource Planning (ERP) for Borisut Logistics"""
