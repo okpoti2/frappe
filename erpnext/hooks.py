@@ -1,19 +1,19 @@
-app_name = "erpnext"
-app_title = "ERPNext"
-app_publisher = "Frappe Technologies Pvt. Ltd."
-app_description = """ERP made simple"""
-app_icon = "fa fa-th"
+app_name = "borisuterp"
+app_title = "BorisutERP"
+app_publisher = "Borisut Logistics"
+app_description = """Enterprise Resource Planning (ERP) for Borisut Logistics"""
+app_icon = "fa fa-ship"
 app_color = "#e74c3c"
-app_email = "hello@frappe.io"
+app_email = "onukpa@logistics.borisutgroup.com"
 app_license = "GNU General Public License (v3)"
-source_link = "https://github.com/frappe/erpnext"
-app_logo_url = "/assets/erpnext/images/erpnext-logo.svg"
+source_link = "https://github.com/okpoti2/BorisutERP"
+app_logo_url = "/assets/erpnext/images/borisut-logistics-logo.svg"
 app_home = "/app/home"
 
 add_to_apps_screen = [
 	{
 		"name": app_name,
-		"logo": "/assets/erpnext/images/erpnext-logo.svg",
+		"logo": "/assets/erpnext/images/borisut-logistics-logo.svg",
 		"title": app_title,
 		"route": app_home,
 		"has_permission": "erpnext.check_app_permission",
@@ -109,8 +109,8 @@ calendars = ["Task", "Work Order", "Sales Order", "Holiday List", "ToDo"]
 website_generators = ["BOM", "Sales Partner"]
 
 website_context = {
-	"favicon": "/assets/erpnext/images/erpnext-favicon.svg",
-	"splash_image": "/assets/erpnext/images/erpnext-logo.svg",
+	"favicon": "/assets/erpnext/images/borisut-logistics-favicon.png",
+	"splash_image": "/assets/erpnext/images/borisut-logistics-logo.svg",
 }
 
 # nosemgrep
@@ -471,13 +471,13 @@ scheduler_events = {
 	],
 }
 
-email_brand_image = "assets/erpnext/images/erpnext-logo.jpg"
+email_brand_image = "assets/erpnext/images/borisut-logistics-logo.png"
 
 default_mail_footer = """
 	<span>
 		Sent via
-		<a class="text-muted" href="https://frappe.io/erpnext?source=via_email_footer" target="_blank">
-			ERPNext
+		<a class="text-muted" href="https://erp.borisutgroup.com" target="_blank">
+			BorisutERP
 		</a>
 	</span>
 """
