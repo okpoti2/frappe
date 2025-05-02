@@ -1,0 +1,44 @@
+{
+    "doctype": "DocType",
+    "name": "Shipper",
+    "module": "Freight",
+    "custom": 0,
+    "fields": [
+      {
+        "fieldname": "shipper_name",
+        "label": "Shipper Name",
+        "fieldtype": "Data",
+        "reqd": 1
+      },
+      {
+        "fieldname": "contact_person",
+        "label": "Contact Person",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "phone",
+        "label": "Phone",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "email",
+        "label": "Email",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "address",
+        "label": "Address",
+        "fieldtype": "Small Text"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ]
+  }
+  

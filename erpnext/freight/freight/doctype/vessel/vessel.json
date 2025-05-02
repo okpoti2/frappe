@@ -1,0 +1,39 @@
+{
+    "doctype": "DocType",
+    "name": "Vessel",
+    "module": "Freight",
+    "custom": 0,
+    "fields": [
+      {
+        "fieldname": "vessel_name",
+        "label": "Vessel Name",
+        "fieldtype": "Data",
+        "reqd": 1
+      },
+      {
+        "fieldname": "imo_number",
+        "label": "IMO Number",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "flag",
+        "label": "Flag",
+        "fieldtype": "Data"
+      },
+      {
+        "fieldname": "capacity_teu",
+        "label": "Capacity (TEU)",
+        "fieldtype": "Float"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ]
+  }
+  

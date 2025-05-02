@@ -1,0 +1,29 @@
+{
+    "doctype": "DocType",
+    "name": "Line",
+    "module": "Freight",
+    "custom": 0,
+    "fields": [
+      {
+        "fieldname": "line_name",
+        "label": "Line Name",
+        "fieldtype": "Data",
+        "reqd": 1
+      },
+      {
+        "fieldname": "description",
+        "label": "Description",
+        "fieldtype": "Small Text"
+      }
+    ],
+    "permissions": [
+      {
+        "role": "System Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      }
+    ]
+  }
+  

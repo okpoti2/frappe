@@ -1,71 +1,95 @@
 {
-    "doctype": "DocType",
-    "name": "Consignment",
-    "module": "Freight",
-    "custom": 1,
-    "fields": [
-      {
-        "fieldname": "container_number",
-        "fieldtype": "Data",
-        "label": "Container Number"
-      },
-      {
-        "fieldname": "shipper",
-        "fieldtype": "Link",
-        "label": "Shipper",
-        "options": "Shipper"
-      },
-      {
-        "fieldname": "carrier_line",
-        "fieldtype": "Data",
-        "label": "Carrier Line"
-      },
-      {
-        "fieldname": "departure_date",
-        "fieldtype": "Date",
-        "label": "Departure Date"
-      },
-      {
-        "fieldname": "arrival_date",
-        "fieldtype": "Date",
-        "label": "Arrival Date"
-      },
-      {
-        "fieldname": "vessel",
-        "fieldtype": "Link",
-        "label": "Vessel",
-        "options": "Vessel"
-      },
-      {
-        "fieldname": "status",
-        "fieldtype": "Select",
-        "label": "Status",
-        "options": "Pending\nComplete"
-      },
-      {
-        "fieldname": "receipt_number",
-        "fieldtype": "Data",
-        "label": "Receipt Number"
-      }
-    ],
-    "istable": 0,
-    "editable_grid": 1,
-    "track_changes": 1,
-    "track_views": 1,
-    "read_only": 0,
-    "is_submittable": 0,
-    "engine": "InnoDB",
-    "permissions": [
-      {
-        "role": "System Manager",
-        "read": 1,
-        "write": 1,
-        "create": 1,
-        "delete": 1,
-        "submit": 1,
-        "cancel": 1,
-        "amend": 1
-      }
-    ]
-  }
-  
+  "doctype": "DocType",
+  "name": "Consignment",
+  "module": "Freight",
+  "custom": 0,
+  "autoname": "naming_series:",
+  "naming_series": "CON-.YYYY.-.####",
+  "fields": [
+    {
+      "fieldname": "shipper",
+      "label": "Shipper",
+      "fieldtype": "Link",
+      "options": "Shipper"
+    },
+    {
+      "fieldname": "vessel",
+      "label": "Vessel",
+      "fieldtype": "Link",
+      "options": "Vessel"
+    },
+    {
+      "fieldname": "line",
+      "label": "Line",
+      "fieldtype": "Link",
+      "options": "Line"
+    },
+    {
+      "fieldname": "departure_port",
+      "label": "Departure Port",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "arrival_port",
+      "label": "Arrival Port",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "departure_date",
+      "label": "Departure Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "arrival_date",
+      "label": "Arrival Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "cargo_description",
+      "label": "Cargo Description",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "weight",
+      "label": "Weight (kg)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "volume",
+      "label": "Volume (m³)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "freight_cost",
+      "label": "Freight Cost (USD)",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "invoice",
+      "label": "Invoice",
+      "fieldtype": "Link",
+      "options": "Sales Invoice"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Draft\nIn Transit\nDelivered"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "is_submittable": 0,
+  "editable_grid": 1,
+  "track_changes": 1,
+  "track_views": 1,
+  "index_web_pages_for_search": 0,
+  "engine": "InnoDB"
+}
