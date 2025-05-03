@@ -34,10 +34,6 @@ doctype_js = {
 	"Event": "public/js/event.js",
 	"Newsletter": "public/js/newsletter.js",
 	"Contact": "public/js/contact.js",
-	"Consignment": "freight/doctype/consignment/consignment.js",
-    "Shipper": "freight/doctype/shipper/shipper.js",
-    "Vessel": "freight/doctype/vessel/vessel.js",
-    "Line": "freight/doctype/line/line.js",
 }
 doctype_list_js = {
 	"Code List": [
@@ -664,15 +660,4 @@ default_log_clearing_doctypes = {
 export_python_type_annotations = True
 
 fields_for_group_similar_items = ["qty", "amount"]
-
-fixtures = [
-    {
-        "dt": "Workspace",
-        "filters": [["module", "=", "Freight"]]
-    },
-    {
-        "dt": "DocType",
-        "filters": [["name", "in", ["Consignment", "Shipper", "Vessel", "Line"]]]
-    }
-]
 

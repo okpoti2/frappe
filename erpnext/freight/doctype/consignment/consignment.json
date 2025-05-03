@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-05-02 23:43:52.308225",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_gu1w"
+ ],
+ "fields": [
+    {
+      "fieldname": "shipper",
+      "label": "Shipper",
+      "fieldtype": "Link",
+      "options": "Shipper"
+    },
+    {
+      "fieldname": "vessel",
+      "label": "Vessel",
+      "fieldtype": "Link",
+      "options": "Vessel"
+    },
+    {
+      "fieldname": "line",
+      "label": "Line",
+      "fieldtype": "Link",
+      "options": "Line"
+    },
+    {
+      "fieldname": "departure_port",
+      "label": "Departure Port",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "arrival_port",
+      "label": "Arrival Port",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "departure_date",
+      "label": "Departure Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "arrival_date",
+      "label": "Arrival Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "cargo_description",
+      "label": "Cargo Description",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "weight",
+      "label": "Weight (kg)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "volume",
+      "label": "Volume (m³)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "freight_cost",
+      "label": "Freight Cost (USD)",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "invoice",
+      "label": "Invoice",
+      "fieldtype": "Link",
+      "options": "Sales Invoice"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Draft\nIn Transit\nDelivered"
+    }
+  ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-02 23:43:52.308225",
+ "modified_by": "Administrator",
+ "module": "Freight",
+ "name": "Consignment",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
