@@ -13,11 +13,52 @@
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "Freight",
- "link_to": "Line",
- "link_type": "DocType",
- "links": [],
- "modified": "2025-05-02 23:22:13.184386",
- "modified_by": "okpoti2@gmail.com",
+ "link_to": "General Ledger",
+ "link_type": "Report",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Shipper",
+   "link_count": 0,
+   "link_to": "Shipper",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Consignment",
+   "link_count": 0,
+   "link_to": "Consignment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Line",
+   "link_count": 0,
+   "link_to": "Line",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Vessel",
+   "link_count": 0,
+   "link_to": "Vessel",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-05-04 23:12:53.424766",
+ "modified_by": "Administrator",
  "module": "Freight",
  "name": "Freight",
  "number_cards": [],
