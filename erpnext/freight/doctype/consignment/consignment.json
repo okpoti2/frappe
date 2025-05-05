@@ -70,7 +70,7 @@
       "fieldname": "invoice",
       "label": "Invoice",
       "fieldtype": "Link",
-      "options": "Sales Invoice"
+      "options": "Consignment Invoice"
     },
     {
       "fieldname": "status",

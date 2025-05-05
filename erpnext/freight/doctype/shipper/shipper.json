@@ -1,47 +1,57 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "prompt",
  "creation": "2025-05-02 23:44:38.226681",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "section_break_kili"
+  "shipper_name",
+  "contact_person",
+  "phone",
+  "email",
+  "address"
  ],
  "fields": [
-    {
-      "fieldname": "shipper_name",
-      "label": "Shipper Name",
-      "fieldtype": "Data",
-      "reqd": 1
-    },
-    {
-      "fieldname": "contact_person",
-      "label": "Contact Person",
-      "fieldtype": "Data"
-    },
-    {
-      "fieldname": "phone",
-      "label": "Phone",
-      "fieldtype": "Data"
-    },
-    {
-      "fieldname": "email",
-      "label": "Email",
-      "fieldtype": "Data"
-    },
-    {
-      "fieldname": "address",
-      "label": "Address",
-      "fieldtype": "Small Text"
-    }
-  ],
+  {
+   "fieldname": "shipper_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Shipper Name/ Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_person",
+   "fieldtype": "Data",
+   "label": "Contact Person"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "reqd": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address",
+   "reqd": 1
+  }
+ ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-02 23:44:38.226681",
+ "modified": "2025-05-04 23:55:18.597515",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Shipper",
+ "naming_rule": "Set by user",
  "owner": "Administrator",
  "permissions": [
   {
@@ -58,7 +68,10 @@
   }
  ],
  "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "shipper_name",
+ "track_changes": 1
 }

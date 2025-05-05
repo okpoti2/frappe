@@ -14,7 +14,11 @@ class Shipper(Document):
 	if TYPE_CHECKING:
 		from frappe.types import DF
 
-
+		address: DF.SmallText
+		contact_person: DF.Data | None
+		email: DF.Data
+		phone: DF.Data
+		shipper_name: DF.Data
 	# end: auto-generated types
 
 	pass
