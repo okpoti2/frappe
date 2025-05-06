@@ -89,6 +89,7 @@
    "label": "Notes"
   },
   {
+   "default": "joke,1,1,1\n",
    "fieldname": "items",
    "fieldtype": "Table",
    "label": "Items",
@@ -117,7 +118,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-05-06 01:06:41.696487",
+ "modified": "2025-05-06 01:35:55.842767",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment Invoice",
