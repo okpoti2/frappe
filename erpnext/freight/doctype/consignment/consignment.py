@@ -14,7 +14,18 @@ class Consignment(Document):
 	if TYPE_CHECKING:
 		from frappe.types import DF
 
-
+		arrival_date: DF.Date | None
+		arrival_port: DF.Data
+		cargo_description: DF.SmallText | None
+		container_number: DF.Data
+		container_typer: DF.Literal["40 ft reefer", "40 ft dry", "20 ft reefer", "20 ft dry", "Pallets"]
+		departure_date: DF.Date
+		departure_port: DF.Data
+		invoice: DF.Link | None
+		line: DF.Link
+		shipper: DF.Link
+		status: DF.Literal["Draft", "In Transit", "Delivered"]
+		vessel: DF.Link
 	# end: auto-generated types
 
 	pass

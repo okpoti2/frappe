@@ -1,91 +1,117 @@
 {
  "actions": [],
- "allow_rename": 1,
+ "autoname": "prompt",
  "creation": "2025-05-02 23:43:52.308225",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "section_break_gu1w"
+  "small_header",
+  "container_number",
+  "container_typer",
+  "shipper",
+  "vessel",
+  "line",
+  "departure_port",
+  "arrival_port",
+  "departure_date",
+  "arrival_date",
+  "cargo_description",
+  "invoice",
+  "status"
  ],
  "fields": [
-    {
-      "fieldname": "shipper",
-      "label": "Shipper",
-      "fieldtype": "Link",
-      "options": "Shipper"
-    },
-    {
-      "fieldname": "vessel",
-      "label": "Vessel",
-      "fieldtype": "Link",
-      "options": "Vessel"
-    },
-    {
-      "fieldname": "line",
-      "label": "Line",
-      "fieldtype": "Link",
-      "options": "Line"
-    },
-    {
-      "fieldname": "departure_port",
-      "label": "Departure Port",
-      "fieldtype": "Data"
-    },
-    {
-      "fieldname": "arrival_port",
-      "label": "Arrival Port",
-      "fieldtype": "Data"
-    },
-    {
-      "fieldname": "departure_date",
-      "label": "Departure Date",
-      "fieldtype": "Date"
-    },
-    {
-      "fieldname": "arrival_date",
-      "label": "Arrival Date",
-      "fieldtype": "Date"
-    },
-    {
-      "fieldname": "cargo_description",
-      "label": "Cargo Description",
-      "fieldtype": "Small Text"
-    },
-    {
-      "fieldname": "weight",
-      "label": "Weight (kg)",
-      "fieldtype": "Float"
-    },
-    {
-      "fieldname": "volume",
-      "label": "Volume (m³)",
-      "fieldtype": "Float"
-    },
-    {
-      "fieldname": "freight_cost",
-      "label": "Freight Cost (USD)",
-      "fieldtype": "Currency"
-    },
-    {
-      "fieldname": "invoice",
-      "label": "Invoice",
-      "fieldtype": "Link",
-      "options": "Consignment Invoice"
-    },
-    {
-      "fieldname": "status",
-      "label": "Status",
-      "fieldtype": "Select",
-      "options": "Draft\nIn Transit\nDelivered"
-    }
-  ],
+  {
+   "fieldname": "shipper",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Shipper",
+   "options": "Shipper",
+   "reqd": 1
+  },
+  {
+   "fieldname": "vessel",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Vessel",
+   "options": "Vessel",
+   "reqd": 1
+  },
+  {
+   "fieldname": "line",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Line",
+   "options": "Line",
+   "reqd": 1
+  },
+  {
+   "fieldname": "departure_port",
+   "fieldtype": "Data",
+   "label": "Departure Port",
+   "reqd": 1
+  },
+  {
+   "fieldname": "arrival_port",
+   "fieldtype": "Data",
+   "label": "Arrival Port",
+   "reqd": 1
+  },
+  {
+   "fieldname": "departure_date",
+   "fieldtype": "Date",
+   "label": "Departure Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "arrival_date",
+   "fieldtype": "Date",
+   "label": "Arrival Date"
+  },
+  {
+   "fieldname": "cargo_description",
+   "fieldtype": "Small Text",
+   "label": "Cargo Description"
+  },
+  {
+   "fieldname": "invoice",
+   "fieldtype": "Link",
+   "label": "Invoice",
+   "options": "Consignment Invoice"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nIn Transit\nDelivered"
+  },
+  {
+   "fieldname": "container_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Container #",
+   "reqd": 1
+  },
+  {
+   "fieldname": "container_typer",
+   "fieldtype": "Select",
+   "label": "Container Type",
+   "options": "40 ft reefer\n40 ft dry\n20 ft reefer\n20 ft dry\nPallets",
+   "reqd": 1
+  },
+  {
+   "fieldname": "small_header",
+   "fieldtype": "Section Break",
+   "label": "NB: All fields marked * are required"
+  }
+ ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-02 23:43:52.308225",
+ "modified": "2025-05-05 23:22:59.414551",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment",
+ "naming_rule": "Set by user",
  "owner": "Administrator",
  "permissions": [
   {
@@ -102,7 +128,9 @@
   }
  ],
  "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "container_number"
 }

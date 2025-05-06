@@ -14,7 +14,14 @@ class ConsignmentInvoiceItem(Document):
 	if TYPE_CHECKING:
 		from frappe.types import DF
 
-
+		description: DF.Data
+		is_default: DF.Check
+		parent: DF.Data
+		parentfield: DF.Data
+		parenttype: DF.Data
+		qty: DF.Float
+		total: DF.Currency
+		unit_price: DF.Currency
 	# end: auto-generated types
 
 	pass

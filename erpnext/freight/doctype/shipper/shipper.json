@@ -3,6 +3,7 @@
  "allow_rename": 1,
  "autoname": "prompt",
  "creation": "2025-05-02 23:44:38.226681",
+ "description": "The cusomer that owns the shipment/consignment",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -45,9 +46,10 @@
   }
  ],
  "grid_page_length": 50,
+ "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-04 23:55:18.597515",
+ "modified": "2025-05-05 23:01:38.435475",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Shipper",
