@@ -25,6 +25,7 @@ class ConsignmentInvoice(Document):
         paid_amount: DF.Currency
         port_of_discharge: DF.Data | None
         ship_to: DF.Data | None
+        status: DF.Literal["Draft", "Paid", "Partially Paid", "Overdue", "Cancelled", "Submitted"]
         vessel: DF.Data | None
     # end: auto-generated types
 

@@ -14,7 +14,9 @@ class Line(Document):
 	if TYPE_CHECKING:
 		from frappe.types import DF
 
-
+		description: DF.SmallText | None
+		line_email: DF.Data | None
+		line_name: DF.Data
 	# end: auto-generated types
 
 	pass

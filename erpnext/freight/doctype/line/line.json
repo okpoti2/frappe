@@ -5,25 +5,34 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "section_break_uze8"
+  "line_name",
+  "line_email",
+  "description"
  ],
  "fields": [
-    {
-      "fieldname": "line_name",
-      "label": "Line Name",
-      "fieldtype": "Data",
-      "reqd": 1
-    },
-    {
-      "fieldname": "description",
-      "label": "Description",
-      "fieldtype": "Small Text"
-    }
-  ],
+  {
+   "fieldname": "line_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Line Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "line_email",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Email"
+  }
+ ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-02 23:37:17.645989",
+ "modified": "2025-05-13 00:01:52.426247",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Line",
@@ -43,7 +52,9 @@
   }
  ],
  "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "line_name"
 }

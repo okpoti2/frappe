@@ -21,6 +21,7 @@
   "section_break_ajdp",
   "items",
   "amended_from",
+  "status",
   "notes"
  ],
  "fields": [
@@ -45,16 +46,21 @@
   {
    "fieldname": "bill_to",
    "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
    "label": "Bill To"
   },
   {
    "fieldname": "ship_to",
    "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
    "label": "Ship To"
   },
   {
    "fieldname": "container_no",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Container No."
   },
   {
@@ -76,11 +82,13 @@
   {
    "fieldname": "paid_amount",
    "fieldtype": "Currency",
+   "in_list_view": 1,
    "label": "Paid Amount"
   },
   {
    "fieldname": "balance_due",
    "fieldtype": "Currency",
+   "in_list_view": 1,
    "label": "Balance Due"
   },
   {
@@ -112,13 +120,23 @@
   {
    "fieldname": "section_break_ajdp",
    "fieldtype": "Section Break"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Draft\nPaid\nPartially Paid\nOverdue\nCancelled\nSubmitted"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-05-06 01:35:55.842767",
+ "modified": "2025-05-13 00:36:56.242150",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment Invoice",
