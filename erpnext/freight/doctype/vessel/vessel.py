@@ -14,7 +14,10 @@ class Vessel(Document):
 	if TYPE_CHECKING:
 		from frappe.types import DF
 
-
+		capacity_teu: DF.Float
+		flag: DF.Data | None
+		imo_number: DF.Data | None
+		vessel_name: DF.Data
 	# end: auto-generated types
 
 	pass

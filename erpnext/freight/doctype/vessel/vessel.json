@@ -5,35 +5,39 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "section_break_efqv"
+  "vessel_name",
+  "imo_number",
+  "flag",
+  "capacity_teu"
  ],
  "fields": [
-      {
-        "fieldname": "vessel_name",
-        "label": "Vessel Name",
-        "fieldtype": "Data",
-        "reqd": 1
-      },
-      {
-        "fieldname": "imo_number",
-        "label": "IMO Number",
-        "fieldtype": "Data"
-      },
-      {
-        "fieldname": "flag",
-        "label": "Flag",
-        "fieldtype": "Data"
-      },
-      {
-        "fieldname": "capacity_teu",
-        "label": "Capacity (TEU)",
-        "fieldtype": "Float"
-      }
-    ],
+  {
+   "fieldname": "vessel_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Vessel Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "imo_number",
+   "fieldtype": "Data",
+   "label": "IMO Number"
+  },
+  {
+   "fieldname": "flag",
+   "fieldtype": "Data",
+   "label": "Flag"
+  },
+  {
+   "fieldname": "capacity_teu",
+   "fieldtype": "Float",
+   "label": "Capacity (TEU)"
+  }
+ ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-02 23:36:56.361788",
+ "modified": "2025-05-14 00:42:02.870413",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Vessel",
@@ -53,7 +57,9 @@
   }
  ],
  "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "vessel_name"
 }

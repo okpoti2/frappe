@@ -24,6 +24,7 @@
    "fieldname": "shipper",
    "fieldtype": "Link",
    "in_list_view": 1,
+   "in_standard_filter": 1,
    "label": "Shipper",
    "options": "Shipper",
    "reqd": 1
@@ -32,6 +33,7 @@
    "fieldname": "vessel",
    "fieldtype": "Link",
    "in_list_view": 1,
+   "in_standard_filter": 1,
    "label": "Vessel",
    "options": "Vessel",
    "reqd": 1
@@ -94,6 +96,7 @@
   {
    "fieldname": "container_typer",
    "fieldtype": "Select",
+   "in_list_view": 1,
    "label": "Container Type",
    "options": "40 ft reefer\n40 ft dry\n20 ft reefer\n20 ft dry\nPallets",
    "reqd": 1
@@ -107,7 +110,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-05 23:22:59.414551",
+ "modified": "2025-05-14 00:45:50.258538",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment",

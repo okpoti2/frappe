@@ -15,18 +15,18 @@ class ConsignmentInvoice(Document):
 
         amended_from: DF.Link | None
         balance_due: DF.Currency
-        bill_to: DF.Data | None
-        container_no: DF.Data | None
+        bill_to: DF.Link | None
+        consignment: DF.Link | None
         currency: DF.Link | None
         invoice_date: DF.Date
         invoice_no: DF.Data
+        invoice_total: DF.Currency
         items: DF.Table[ConsignmentInvoiceItem]
         notes: DF.SmallText | None
         paid_amount: DF.Currency
         port_of_discharge: DF.Data | None
         ship_to: DF.Data | None
         status: DF.Literal["Draft", "Paid", "Partially Paid", "Overdue", "Cancelled", "Submitted"]
-        vessel: DF.Data | None
     # end: auto-generated types
 
     def before_save(self):

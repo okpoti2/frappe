@@ -9,9 +9,9 @@
   "section_break_lwwx",
   "invoice_no",
   "bill_to",
-  "container_no",
-  "vessel",
+  "consignment",
   "paid_amount",
+  "status",
   "column_break_lqfr",
   "invoice_date",
   "ship_to",
@@ -20,9 +20,10 @@
   "balance_due",
   "section_break_ajdp",
   "items",
-  "amended_from",
-  "status",
-  "notes"
+  "invoice_total",
+  "section_break_wrwg",
+  "notes",
+  "amended_from"
  ],
  "fields": [
   {
@@ -45,10 +46,11 @@
   },
   {
    "fieldname": "bill_to",
-   "fieldtype": "Data",
+   "fieldtype": "Link",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "Bill To"
+   "label": "Bill To",
+   "options": "Shipper"
   },
   {
    "fieldname": "ship_to",
@@ -58,20 +60,9 @@
    "label": "Ship To"
   },
   {
-   "fieldname": "container_no",
-   "fieldtype": "Data",
-   "in_list_view": 1,
-   "label": "Container No."
-  },
-  {
    "fieldname": "port_of_discharge",
    "fieldtype": "Data",
    "label": "Port of Discharge"
-  },
-  {
-   "fieldname": "vessel",
-   "fieldtype": "Data",
-   "label": "Vessel"
   },
   {
    "fieldname": "currency",
@@ -82,14 +73,14 @@
   {
    "fieldname": "paid_amount",
    "fieldtype": "Currency",
-   "in_list_view": 1,
    "label": "Paid Amount"
   },
   {
    "fieldname": "balance_due",
    "fieldtype": "Currency",
    "in_list_view": 1,
-   "label": "Balance Due"
+   "label": "Balance Due",
+   "read_only": 1
   },
   {
    "fieldname": "notes",
@@ -97,7 +88,6 @@
    "label": "Notes"
   },
   {
-   "default": "joke,1,1,1\n",
    "fieldname": "items",
    "fieldtype": "Table",
    "label": "Items",
@@ -130,13 +120,30 @@
    "in_standard_filter": 1,
    "label": "Status",
    "options": "Draft\nPaid\nPartially Paid\nOverdue\nCancelled\nSubmitted"
+  },
+  {
+   "fieldname": "consignment",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Consignment",
+   "options": "Consignment"
+  },
+  {
+   "fieldname": "invoice_total",
+   "fieldtype": "Currency",
+   "label": "Total",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_wrwg",
+   "fieldtype": "Section Break"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-05-13 00:36:56.242150",
+ "modified": "2025-05-14 01:48:02.529417",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment Invoice",
