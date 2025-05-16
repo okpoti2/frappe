@@ -16,6 +16,7 @@ class Consignment(Document):
 
 		arrival_date: DF.Date | None
 		arrival_port: DF.Data
+		bill_status: DF.Literal["Paid", "Not Paid"]
 		cargo_description: DF.SmallText | None
 		container_number: DF.Data
 		container_typer: DF.Literal["40 ft reefer", "40 ft dry", "20 ft reefer", "20 ft dry", "Pallets"]

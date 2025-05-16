@@ -13,8 +13,8 @@
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "Freight",
- "link_to": "General Ledger",
- "link_type": "Report",
+ "link_to": "freight-dashboard",
+ "link_type": "Page",
  "links": [
   {
    "hidden": 0,
@@ -57,7 +57,7 @@
    "type": "Link"
   }
  ],
- "modified": "2025-05-04 23:12:53.424766",
+ "modified": "2025-05-16 22:39:22.708393",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Freight",
