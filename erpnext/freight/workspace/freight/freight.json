@@ -13,7 +13,7 @@
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "Freight",
- "link_to": "freight-dashboard",
+ "link_to": "warehouse-capacity-summary",
  "link_type": "Page",
  "links": [
   {
@@ -55,9 +55,19 @@
    "link_type": "DocType",
    "onboard": 0,
    "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Consignment Invoice",
+   "link_count": 0,
+   "link_to": "Consignment Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
   }
  ],
- "modified": "2025-05-16 22:39:22.708393",
+ "modified": "2025-05-17 21:21:01.913051",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Freight",

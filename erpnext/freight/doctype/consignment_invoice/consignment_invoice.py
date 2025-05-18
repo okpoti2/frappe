@@ -19,7 +19,7 @@ class ConsignmentInvoice(Document):
         consignment: DF.Link | None
         currency: DF.Link | None
         invoice_date: DF.Date
-        invoice_no: DF.Data
+        invoice_no: DF.Data | None
         invoice_total: DF.Currency
         items: DF.Table[ConsignmentInvoiceItem]
         notes: DF.SmallText | None
@@ -29,30 +29,6 @@ class ConsignmentInvoice(Document):
         status: DF.Literal["Draft", "Paid", "Partially Paid", "Overdue", "Cancelled", "Submitted"]
     # end: auto-generated types
 
-    def before_save(self):
-        if not self.items:
-            default_items = [
-                {
-                    "description": "Customs Declaration",
-                    "qty": 1,
-                    "unit_price": 760.00,
-                    "total": 760.00,
-                    "is_default": 1
-                },
-                {
-                    "description": "Trucking",
-                    "qty": 1,
-                    "unit_price": 3200.00,
-                    "total": 3200.00,
-                    "is_default": 1
-                },
-				{
-                    "description": "Customs Release",
-                    "qty": 1,
-                    "unit_price": 800.00,
-                    "total": 800.00,
-                    "is_default": 1
-                },
-            ]
-            for item in default_items:
-                self.append("items", item)
+    def after_insert(self):
+        if not self.invoice_no or self.invoice_no == "Generating...":
+            self.db_set('invoice_no', f"INV: {self.name.upper()}")
