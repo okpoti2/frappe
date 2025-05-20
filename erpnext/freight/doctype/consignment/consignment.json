@@ -62,7 +62,7 @@
   {
    "fieldname": "departure_date",
    "fieldtype": "Date",
-   "in_standard_filter": 1,
+   "in_filter": 1,
    "label": "Departure Date",
    "reqd": 1
   },
@@ -120,7 +120,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-14 12:36:19.368180",
+ "modified": "2025-05-20 01:46:44.196239",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment",

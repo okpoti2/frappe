@@ -9,11 +9,11 @@
  "for_user": "",
  "hide_custom": 0,
  "icon": "workflow",
- "idx": 0,
+ "idx": 5,
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "Freight",
- "link_to": "warehouse-capacity-summary",
+ "link_to": "dashboard-view",
  "link_type": "Page",
  "links": [
   {
@@ -55,19 +55,9 @@
    "link_type": "DocType",
    "onboard": 0,
    "type": "Link"
-  },
-  {
-   "hidden": 0,
-   "is_query_report": 0,
-   "label": "Consignment Invoice",
-   "link_count": 0,
-   "link_to": "Consignment Invoice",
-   "link_type": "DocType",
-   "onboard": 0,
-   "type": "Link"
   }
  ],
- "modified": "2025-05-17 21:21:01.913051",
+ "modified": "2025-05-20 01:49:40.349640",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Freight",
