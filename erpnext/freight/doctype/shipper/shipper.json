@@ -1,7 +1,6 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "prompt",
  "creation": "2025-05-02 23:44:38.226681",
  "description": "The cusomer that owns the shipment/consignment",
  "doctype": "DocType",
@@ -49,11 +48,10 @@
  "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-05 23:01:38.435475",
+ "modified": "2025-05-19 23:47:40.729467",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Shipper",
- "naming_rule": "Set by user",
  "owner": "Administrator",
  "permissions": [
   {
