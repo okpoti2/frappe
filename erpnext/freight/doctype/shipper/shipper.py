@@ -16,7 +16,7 @@ class Shipper(Document):
 
 		address: DF.SmallText
 		contact_person: DF.Data | None
-		email: DF.Data
+		email: DF.Data | None
 		phone: DF.Data
 		shipper_name: DF.Data
 	# end: auto-generated types
