@@ -7,7 +7,7 @@
  "field_order": [
   "small_header",
   "container_number",
-  "container_typer",
+  "container_type",
   "shipper",
   "vessel",
   "line",
@@ -96,14 +96,6 @@
    "reqd": 1
   },
   {
-   "fieldname": "container_typer",
-   "fieldtype": "Select",
-   "in_list_view": 1,
-   "label": "Container Type",
-   "options": "40 ft reefer\n40 ft dry\n20 ft reefer\n20 ft dry\nPallets",
-   "reqd": 1
-  },
-  {
    "fieldname": "small_header",
    "fieldtype": "Section Break",
    "label": "NB: All fields marked * are required"
@@ -115,12 +107,21 @@
    "in_standard_filter": 1,
    "label": "Bill Status",
    "options": "Paid\nNot Paid"
+  },
+  {
+   "fieldname": "container_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Container Type",
+   "options": "40 ft reefer\n40 ft dry\n20 ft reefer\n20 ft dry\nPallets",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
+ "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-20 01:46:44.196239",
+ "modified": "2025-05-21 15:31:47.934885",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment",

@@ -5,9 +5,6 @@
   },
   {
    "card": "Total Consignments Monthly"
-  },
-  {
-   "card": "Total Amount Owed Monthly"
   }
  ],
  "charts": [
@@ -27,7 +24,7 @@
  "idx": 0,
  "is_default": 0,
  "is_standard": 1,
- "modified": "2025-05-20 02:29:10.310505",
+ "modified": "2025-05-20 23:51:33.869783",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Freight",

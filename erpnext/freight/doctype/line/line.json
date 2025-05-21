@@ -30,9 +30,10 @@
   }
  ],
  "grid_page_length": 50,
+ "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-13 00:01:52.426247",
+ "modified": "2025-05-21 00:21:03.275643",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Line",

@@ -19,7 +19,7 @@ class Consignment(Document):
 		bill_status: DF.Literal["Paid", "Not Paid"]
 		cargo_description: DF.SmallText | None
 		container_number: DF.Data
-		container_typer: DF.Literal["40 ft reefer", "40 ft dry", "20 ft reefer", "20 ft dry", "Pallets"]
+		container_type: DF.Literal["40 ft reefer", "40 ft dry", "20 ft reefer", "20 ft dry", "Pallets"]
 		departure_date: DF.Date
 		departure_port: DF.Data
 		invoice: DF.Link | None

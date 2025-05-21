@@ -39,9 +39,10 @@
   }
  ],
  "grid_page_length": 50,
+ "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-14 12:27:11.975920",
+ "modified": "2025-05-21 00:21:58.847860",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Vessel",
