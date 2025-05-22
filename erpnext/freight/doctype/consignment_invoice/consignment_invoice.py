@@ -15,9 +15,9 @@ class ConsignmentInvoice(Document):
 
         amended_from: DF.Link | None
         balance_due: DF.Currency
-        bill_to: DF.Link | None
-        consignment: DF.Link | None
-        currency: DF.Link | None
+        bill_to: DF.Link
+        consignment: DF.Link
+        currency: DF.Link
         invoice_date: DF.Date
         invoice_no: DF.Data | None
         invoice_total: DF.Currency
@@ -25,7 +25,7 @@ class ConsignmentInvoice(Document):
         notes: DF.SmallText | None
         paid_amount: DF.Currency
         port_of_discharge: DF.Data | None
-        ship_to: DF.Data | None
+        ship_to: DF.Data
         status: DF.Literal["Draft", "Paid", "Partially Paid", "Overdue", "Cancelled", "Submitted"]
     # end: auto-generated types
 

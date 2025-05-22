@@ -49,14 +49,16 @@
    "in_list_view": 1,
    "in_standard_filter": 1,
    "label": "Bill To",
-   "options": "Shipper"
+   "options": "Shipper",
+   "reqd": 1
   },
   {
    "fieldname": "ship_to",
    "fieldtype": "Data",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "Ship To"
+   "label": "Ship To",
+   "reqd": 1
   },
   {
    "fieldname": "port_of_discharge",
@@ -67,7 +69,8 @@
    "fieldname": "currency",
    "fieldtype": "Link",
    "label": "Currency",
-   "options": "Currency"
+   "options": "Currency",
+   "reqd": 1
   },
   {
    "fieldname": "paid_amount",
@@ -125,7 +128,8 @@
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "Consignment",
-   "options": "Consignment"
+   "options": "Consignment",
+   "reqd": 1
   },
   {
    "fieldname": "invoice_total",
@@ -142,7 +146,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-05-20 00:04:24.133326",
+ "modified": "2025-05-22 14:05:49.982035",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment Invoice",
