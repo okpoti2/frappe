@@ -15,7 +15,7 @@ class Consignment(Document):
 		from frappe.types import DF
 
 		arrival_date: DF.Date | None
-		arrival_port: DF.Data
+		arrival_port: DF.Data | None
 		bill_status: DF.Literal["Paid", "Not Paid"]
 		cargo_description: DF.SmallText | None
 		container_number: DF.Data
