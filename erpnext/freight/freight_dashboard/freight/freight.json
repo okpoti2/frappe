@@ -13,7 +13,7 @@
    "width": "Half"
   },
   {
-   "chart": "Shipper-wise Consignment",
+   "chart": "Consignment Monthly",
    "width": "Half"
   }
  ],
@@ -24,7 +24,7 @@
  "idx": 0,
  "is_default": 1,
  "is_standard": 1,
- "modified": "2025-05-23 02:00:33.455011",
+ "modified": "2025-05-26 02:01:40.480484",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Freight",

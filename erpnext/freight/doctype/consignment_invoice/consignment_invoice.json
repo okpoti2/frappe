@@ -1,6 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "INV:",
  "creation": "2025-05-04 23:57:37.193703",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -146,10 +147,11 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-05-22 14:05:49.982035",
+ "modified": "2025-05-27 12:30:17.332361",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment Invoice",
+ "naming_rule": "By \"Naming Series\" field",
  "owner": "Administrator",
  "permissions": [
   {

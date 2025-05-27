@@ -1,7 +1,16 @@
 {
  "app": "erpnext",
- "charts": [],
- "content": "[{\"id\":\"VBMgmbh8cG\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Freight</span>\",\"col\":12}}]",
+ "charts": [
+  {
+   "chart_name": "Amount Owed",
+   "label": "Amount owed"
+  },
+  {
+   "chart_name": "Shipper-wise Consignment",
+   "label": "Consignments by Shipper"
+  }
+ ],
+ "content": "[{\"id\":\"VBMgmbh8cG\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Enterprise Resource Planning (ERP) for Borisut Logistics</span>\",\"col\":12}},{\"id\":\"LD_frJonIw\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Shippers\",\"col\":6}},{\"id\":\"lQlNvbLs6_\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Consignments Monthly\",\"col\":6}},{\"id\":\"UgFwkyETCQ\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Consignments by Shipper\",\"col\":12}},{\"id\":\"bwW4swqgEE\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Amount owed\",\"col\":12}}]",
  "creation": "2025-05-02 01:06:42.990266",
  "custom_blocks": [],
  "docstatus": 0,
@@ -9,7 +18,7 @@
  "for_user": "",
  "hide_custom": 0,
  "icon": "workflow",
- "idx": 5,
+ "idx": 8,
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "Freight",
@@ -57,11 +66,20 @@
    "type": "Link"
   }
  ],
- "modified": "2025-05-20 01:49:40.349640",
+ "modified": "2025-05-23 18:36:16.593378",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Freight",
- "number_cards": [],
+ "number_cards": [
+  {
+   "label": "Total Shippers",
+   "number_card_name": "Total Shippers"
+  },
+  {
+   "label": "Total Consignments Monthly",
+   "number_card_name": "Total Consignments Monthly"
+  }
+ ],
  "owner": "okpoti2@gmail.com",
  "parent_page": "",
  "public": 1,
@@ -70,5 +88,5 @@
  "sequence_id": 23.0,
  "shortcuts": [],
  "title": "Freight",
- "type": "Link"
+ "type": "Workspace"
 }
