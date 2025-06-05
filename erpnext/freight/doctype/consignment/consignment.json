@@ -1,7 +1,6 @@
 {
  "actions": [],
  "allow_import": 1,
- "autoname": "prompt",
  "creation": "2025-05-02 23:43:52.308225",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -49,6 +48,7 @@
    "reqd": 1
   },
   {
+   "default": "Tema",
    "fieldname": "departure_port",
    "fieldtype": "Data",
    "label": "Departure Port",
@@ -121,11 +121,10 @@
  "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-05-22 15:43:57.864213",
+ "modified": "2025-06-05 13:35:24.555840",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment",
- "naming_rule": "Set by user",
  "owner": "Administrator",
  "permissions": [
   {
