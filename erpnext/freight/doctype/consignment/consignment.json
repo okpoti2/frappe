@@ -2,6 +2,7 @@
  "actions": [],
  "allow_import": 1,
  "creation": "2025-05-02 23:43:52.308225",
+ "default_view": "List",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -63,12 +64,15 @@
    "fieldname": "departure_date",
    "fieldtype": "Date",
    "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
    "label": "Departure Date",
    "reqd": 1
   },
   {
    "fieldname": "arrival_date",
    "fieldtype": "Date",
+   "in_list_view": 1,
    "label": "Arrival Date"
   },
   {
@@ -121,7 +125,7 @@
  "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-06-05 13:35:24.555840",
+ "modified": "2025-06-09 14:48:40.731874",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment",
@@ -141,8 +145,9 @@
   }
  ],
  "row_format": "Dynamic",
+ "show_name_in_global_search": 1,
  "show_title_field_in_link": 1,
- "sort_field": "creation",
+ "sort_field": "departure_date",
  "sort_order": "DESC",
  "states": [],
  "title_field": "container_number"
