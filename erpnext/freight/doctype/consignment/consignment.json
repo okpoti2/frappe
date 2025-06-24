@@ -1,6 +1,7 @@
 {
  "actions": [],
  "allow_import": 1,
+ "allow_rename": 1,
  "creation": "2025-05-02 23:43:52.308225",
  "default_view": "List",
  "doctype": "DocType",
@@ -125,7 +126,7 @@
  "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-06-09 14:48:40.731874",
+ "modified": "2025-06-13 17:08:10.003936",
  "modified_by": "Administrator",
  "module": "Freight",
  "name": "Consignment",
@@ -150,5 +151,6 @@
  "sort_field": "departure_date",
  "sort_order": "DESC",
  "states": [],
- "title_field": "container_number"
+ "title_field": "container_number",
+ "track_changes": 1
 }
