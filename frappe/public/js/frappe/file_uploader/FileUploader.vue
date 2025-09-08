@@ -163,6 +163,23 @@
 						</svg>
 						<div class="mt-1">{{ __("Google Drive") }}</div>
 					</button>
+					<template v-for="option in additional_upload_handlers">
+						<button class="btn btn-file-upload" @click="option.wrappedAction">
+							<svg
+								v-if="typeof option.icon === 'string'"
+								v-html="option.icon"
+								width="30"
+								height="30"
+							/>
+							<component
+								v-else-if="option.icon"
+								:is="option.icon"
+								width="30"
+								height="30"
+							/>
+							<div class="mt-1">{{ option.label }}</div>
+						</button>
+					</template>
 				</div>
 				<div class="mt-3 text-center" v-if="upload_notes">
 					{{ upload_notes }}
@@ -290,6 +307,9 @@ const props = defineProps({
 	},
 	allow_google_drive: {
 		default: true,
+	},
+	additional_upload_handlers: {
+		default: [],
 	},
 });
 
@@ -524,37 +544,14 @@ function upload_via_file_browser() {
 		library_file_name: selected_file.value,
 	});
 }
-
-async function validate_html_url(url) {
-	try {
-		let response = await fetch(url, { method: "HEAD" });
-		let contentType = response.headers.get("Content-Type");
-
-		if (contentType && contentType.includes("text/html")) {
-			return false;
-		}
-	} catch (error) {
-		console.log("Error fetching URL:", error);
-	}
-	return true;
-}
-
-async function upload_via_web_link() {
+function upload_via_web_link() {
 	let file_url = web_link.value.url;
 	if (!file_url) {
 		frappe.msgprint(__("Invalid URL"));
 		close_dialog.value = true;
 		return Promise.reject();
 	}
-
 	file_url = decodeURI(file_url);
-	const is_valid = await validate_html_url(file_url);
-
-	if (!is_valid) {
-		frappe.msgprint(__("Invalid or unsupported URL"));
-		return Promise.reject();
-	}
-
 	close_dialog.value = true;
 	return upload_file({
 		file_url,
@@ -668,7 +665,9 @@ function upload_file(file, i) {
 		if (file.file_url) {
 			form_data.append("file_url", file.file_url);
 		}
-
+		if (file.file_size) {
+			form_data.append("file_size", file.file_size);
+		}
 		if (file.file_name) {
 			form_data.append("file_name", file.file_name);
 		}
@@ -785,6 +784,7 @@ watch(
 defineExpose({
 	files,
 	add_files,
+	upload_file,
 	upload_files,
 	toggle_all_private,
 	wrapper_ready,
