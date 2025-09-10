@@ -8,6 +8,8 @@ latest_updates.json
 dist/
 erpnext/public/dist
 erpnext/docs/current
+hrms/public/dist
+hrms/docs/current
 *.swp
 *.swo
 __pycache__
