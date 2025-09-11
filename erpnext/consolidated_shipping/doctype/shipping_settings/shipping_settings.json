@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-11 00:33:30.605274",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "per_cbm_rate",
+  "fixed_fee",
+  "default_margin",
+  "vehicle_fee"
+ ],
+ "fields": [
+  {
+   "fieldname": "per_cbm_rate",
+   "fieldtype": "Currency",
+   "label": "Per CBM Rate"
+  },
+  {
+   "fieldname": "fixed_fee",
+   "fieldtype": "Currency",
+   "label": "Fixed Fee"
+  },
+  {
+   "fieldname": "default_margin",
+   "fieldtype": "Float",
+   "label": "Default Margin"
+  },
+  {
+   "fieldname": "vehicle_fee",
+   "fieldtype": "Currency",
+   "label": "Vehicle Service Fee"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-11 00:47:49.770513",
+ "modified_by": "Administrator",
+ "module": "Consolidated Shipping",
+ "name": "Shipping Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

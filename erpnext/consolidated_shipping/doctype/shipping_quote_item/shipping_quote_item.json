@@ -1,0 +1,117 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-11 01:05:51.324434",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item_type",
+  "hs_code",
+  "description",
+  "new_or_used",
+  "length_cm",
+  "width_cm",
+  "height_cm",
+  "volume_m3",
+  "cif_value",
+  "duty_rate_percent",
+  "duty_amount",
+  "service_base",
+  "service_charge",
+  "item_total"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_type",
+   "fieldtype": "Link",
+   "label": "Item Type",
+   "options": "HS Duty Table"
+  },
+  {
+   "fetch_from": "item_type.hs_code",
+   "fieldname": "hs_code",
+   "fieldtype": "Data",
+   "label": "HS Code"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description"
+  },
+  {
+   "fieldname": "new_or_used",
+   "fieldtype": "Select",
+   "label": "New or Used",
+   "options": "New\nUsed"
+  },
+  {
+   "fieldname": "length_cm",
+   "fieldtype": "Float",
+   "label": "Length (cm)"
+  },
+  {
+   "fieldname": "width_cm",
+   "fieldtype": "Float",
+   "label": "Width (cm)"
+  },
+  {
+   "fieldname": "height_cm",
+   "fieldtype": "Float",
+   "label": "Height (cm)"
+  },
+  {
+   "fieldname": "volume_m3",
+   "fieldtype": "Float",
+   "label": "Volume (cubic meter)"
+  },
+  {
+   "fieldname": "cif_value",
+   "fieldtype": "Currency",
+   "label": "CIF Value"
+  },
+  {
+   "fieldname": "duty_rate_percent",
+   "fieldtype": "Float",
+   "label": "Duty Rate %"
+  },
+  {
+   "description": "CIF \u00d7 rate",
+   "fieldname": "duty_amount",
+   "fieldtype": "Currency",
+   "label": "Duty Amount"
+  },
+  {
+   "description": "Volume \u00d7 rate + fee",
+   "fieldname": "service_base",
+   "fieldtype": "Currency",
+   "label": "Service Base"
+  },
+  {
+   "description": "Service Base \u00d7 (1+margin)",
+   "fieldname": "service_charge",
+   "fieldtype": "Currency",
+   "label": "Service Charge"
+  },
+  {
+   "description": "Service Charge + Duty",
+   "fieldname": "item_total",
+   "fieldtype": "Currency",
+   "label": "Item Total"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-09-11 01:32:06.415431",
+ "modified_by": "Administrator",
+ "module": "Consolidated Shipping",
+ "name": "Shipping Quote Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

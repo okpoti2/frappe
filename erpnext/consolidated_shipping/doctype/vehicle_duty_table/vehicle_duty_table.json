@@ -1,0 +1,91 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-11 00:22:23.805426",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "hs_code",
+  "vehicle_type",
+  "engine_cc_range",
+  "age_category",
+  "duty_percent",
+  "vat_percent",
+  "nhil_percent",
+  "other_levies"
+ ],
+ "fields": [
+  {
+   "fieldname": "hs_code",
+   "fieldtype": "Data",
+   "label": "HS Code"
+  },
+  {
+   "fieldname": "vehicle_type",
+   "fieldtype": "Select",
+   "label": "Vehicle Type",
+   "options": "Passenger Car\nSUV / Station Wagon\nPickup / Light Truck\nVan / Minivan\nBus (Commercial Passenger)\nTruck (Medium/Heavy Duty)\nMotorcycle / Scooter\nSpecial Vehicle"
+  },
+  {
+   "fieldname": "engine_cc_range",
+   "fieldtype": "Data",
+   "label": "Engine CC range"
+  },
+  {
+   "fieldname": "age_category",
+   "fieldtype": "Select",
+   "label": "Age Category",
+   "options": "0 - 5 yrs\n6 - 10 yrs\n> 10 yrs"
+  },
+  {
+   "fieldname": "duty_percent",
+   "fieldtype": "Float",
+   "label": "Duty %"
+  },
+  {
+   "default": "15",
+   "fieldname": "vat_percent",
+   "fieldtype": "Float",
+   "label": "VAT %"
+  },
+  {
+   "default": "2.5",
+   "fieldname": "nhil_percent",
+   "fieldtype": "Float",
+   "label": "NHIL %"
+  },
+  {
+   "default": "0",
+   "fieldname": "other_levies",
+   "fieldtype": "Float",
+   "label": "Levies % (Others)"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-11 00:32:28.691026",
+ "modified_by": "Administrator",
+ "module": "Consolidated Shipping",
+ "name": "Vehicle Duty Table",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "hs_code"
+}

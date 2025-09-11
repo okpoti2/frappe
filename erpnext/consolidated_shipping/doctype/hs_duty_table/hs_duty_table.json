@@ -5,18 +5,99 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "section_break_peyb"
+  "column_break_tuoc",
+  "hs_code",
+  "item_description",
+  "duty_new",
+  "duty_old",
+  "vat_percent",
+  "nhil_percent",
+  "getfund_percent",
+  "au_levy_percent",
+  "ecowas_levy_percent",
+  "exim_levy_percent",
+  "processing_fee_percent",
+  "effective_total_percent"
  ],
  "fields": [
   {
-   "fieldname": "section_break_peyb",
-   "fieldtype": "Section Break"
+   "fieldname": "au_levy_percent",
+   "fieldtype": "Float",
+   "label": "AU Levy %"
+  },
+  {
+   "fieldname": "hs_code",
+   "fieldtype": "Data",
+   "label": "HS Code"
+  },
+  {
+   "fieldname": "item_description",
+   "fieldtype": "Data",
+   "label": "Item Description"
+  },
+  {
+   "description": "Base duty",
+   "fieldname": "duty_new",
+   "fieldtype": "Float",
+   "label": "Duty New"
+  },
+  {
+   "description": "Lower rate",
+   "fieldname": "duty_old",
+   "fieldtype": "Float",
+   "label": "Duty Old"
+  },
+  {
+   "default": "15",
+   "fieldname": "vat_percent",
+   "fieldtype": "Float",
+   "label": "VAT %"
+  },
+  {
+   "default": "2.5",
+   "fieldname": "nhil_percent",
+   "fieldtype": "Float",
+   "label": "NHIL %"
+  },
+  {
+   "default": "2.5",
+   "fieldname": "getfund_percent",
+   "fieldtype": "Float",
+   "label": "GETFund %"
+  },
+  {
+   "default": "0.5",
+   "fieldname": "ecowas_levy_percent",
+   "fieldtype": "Float",
+   "label": "ECOWAS Levy %"
+  },
+  {
+   "default": "0.75",
+   "fieldname": "exim_levy_percent",
+   "fieldtype": "Float",
+   "label": "EXIM Levy %"
+  },
+  {
+   "default": "1",
+   "fieldname": "processing_fee_percent",
+   "fieldtype": "Float",
+   "label": "Processing Fee %"
+  },
+  {
+   "fieldname": "effective_total_percent",
+   "fieldtype": "Float",
+   "label": "Effective Total %"
+  },
+  {
+   "default": "0.2",
+   "fieldname": "column_break_tuoc",
+   "fieldtype": "Column Break"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-09-10 02:10:15.909500",
+ "modified": "2025-09-11 01:21:28.942094",
  "modified_by": "Administrator",
  "module": "Consolidated Shipping",
  "name": "HS Duty Table",
@@ -38,5 +119,6 @@
  "row_format": "Dynamic",
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "hs_code"
 }

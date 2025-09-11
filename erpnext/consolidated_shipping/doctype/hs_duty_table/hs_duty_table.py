@@ -14,7 +14,18 @@ class HSDutyTable(Document):
 	if TYPE_CHECKING:
 		from frappe.types import DF
 
-
+		au_levy_percent: DF.Float
+		duty_new: DF.Float
+		duty_old: DF.Float
+		ecowas_levy_percent: DF.Float
+		effective_total_percent: DF.Float
+		exim_levy_percent: DF.Float
+		getfund_percent: DF.Float
+		hs_code: DF.Data | None
+		item_description: DF.Data | None
+		nhil_percent: DF.Float
+		processing_fee_percent: DF.Float
+		vat_percent: DF.Float
 	# end: auto-generated types
 
 	pass
