@@ -1,7 +1,9 @@
 {
  "actions": [],
+ "allow_import": 1,
  "allow_rename": 1,
  "creation": "2025-09-10 02:10:15.909500",
+ "default_view": "List",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -9,7 +11,7 @@
   "hs_code",
   "item_description",
   "duty_new",
-  "duty_old",
+  "duty_used",
   "vat_percent",
   "nhil_percent",
   "getfund_percent",
@@ -23,81 +25,113 @@
   {
    "fieldname": "au_levy_percent",
    "fieldtype": "Float",
-   "label": "AU Levy %"
+   "in_list_view": 1,
+   "label": "AU Levy %",
+   "non_negative": 1,
+   "precision": "2"
   },
   {
    "fieldname": "hs_code",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "HS Code"
   },
   {
    "fieldname": "item_description",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Item Description"
   },
   {
    "description": "Base duty",
    "fieldname": "duty_new",
    "fieldtype": "Float",
-   "label": "Duty New"
-  },
-  {
-   "description": "Lower rate",
-   "fieldname": "duty_old",
-   "fieldtype": "Float",
-   "label": "Duty Old"
+   "in_list_view": 1,
+   "label": "Duty New",
+   "non_negative": 1,
+   "precision": "2"
   },
   {
    "default": "15",
    "fieldname": "vat_percent",
    "fieldtype": "Float",
-   "label": "VAT %"
+   "in_list_view": 1,
+   "label": "VAT %",
+   "non_negative": 1,
+   "precision": "2"
   },
   {
    "default": "2.5",
    "fieldname": "nhil_percent",
    "fieldtype": "Float",
-   "label": "NHIL %"
+   "in_list_view": 1,
+   "label": "NHIL %",
+   "non_negative": 1,
+   "precision": "2"
   },
   {
    "default": "2.5",
    "fieldname": "getfund_percent",
    "fieldtype": "Float",
-   "label": "GETFund %"
+   "in_list_view": 1,
+   "label": "GETFund %",
+   "non_negative": 1,
+   "precision": "2"
   },
   {
    "default": "0.5",
    "fieldname": "ecowas_levy_percent",
    "fieldtype": "Float",
-   "label": "ECOWAS Levy %"
+   "in_list_view": 1,
+   "label": "ECOWAS Levy %",
+   "non_negative": 1,
+   "precision": "2"
   },
   {
    "default": "0.75",
    "fieldname": "exim_levy_percent",
    "fieldtype": "Float",
-   "label": "EXIM Levy %"
+   "in_list_view": 1,
+   "label": "EXIM Levy %",
+   "non_negative": 1,
+   "precision": "2"
   },
   {
    "default": "1",
    "fieldname": "processing_fee_percent",
    "fieldtype": "Float",
-   "label": "Processing Fee %"
+   "in_list_view": 1,
+   "label": "Processing Fee %",
+   "non_negative": 1,
+   "precision": "2"
   },
   {
    "fieldname": "effective_total_percent",
    "fieldtype": "Float",
-   "label": "Effective Total %"
+   "in_list_view": 1,
+   "label": "Effective Total %",
+   "non_negative": 1,
+   "precision": "2"
   },
   {
    "default": "0.2",
    "fieldname": "column_break_tuoc",
    "fieldtype": "Column Break"
+  },
+  {
+   "description": "Lower rate",
+   "fieldname": "duty_used",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Duty Old",
+   "non_negative": 1,
+   "precision": "2"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-09-11 01:21:28.942094",
+ "modified": "2025-09-11 15:23:12.508656",
  "modified_by": "Administrator",
  "module": "Consolidated Shipping",
  "name": "HS Duty Table",
@@ -117,6 +151,7 @@
   }
  ],
  "row_format": "Dynamic",
+ "show_name_in_global_search": 1,
  "sort_field": "creation",
  "sort_order": "DESC",
  "states": [],

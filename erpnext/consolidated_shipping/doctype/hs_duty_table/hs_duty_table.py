@@ -16,7 +16,7 @@ class HSDutyTable(Document):
 
 		au_levy_percent: DF.Float
 		duty_new: DF.Float
-		duty_old: DF.Float
+		duty_used: DF.Float
 		ecowas_levy_percent: DF.Float
 		effective_total_percent: DF.Float
 		exim_levy_percent: DF.Float
