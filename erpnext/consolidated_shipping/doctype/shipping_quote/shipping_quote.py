@@ -22,7 +22,7 @@ class ShippingQuote(Document):
 		items: DF.Table[ShippingQuoteItem]
 		quote_date: DF.Date | None
 		total_customs_charges: DF.Currency
-		total_service_charges: DF.Currency
+		total_service_charge: DF.Currency
 	# end: auto-generated types
 
 	pass

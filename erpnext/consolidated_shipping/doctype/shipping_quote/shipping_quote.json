@@ -12,7 +12,7 @@
   "items_section",
   "items",
   "totals_section",
-  "total_service_charges",
+  "total_service_charge",
   "total_customs_charges",
   "grand_total_outlay"
  ],
@@ -53,11 +53,6 @@
    "label": "Totals"
   },
   {
-   "fieldname": "total_service_charges",
-   "fieldtype": "Currency",
-   "label": "Total Service Charges"
-  },
-  {
    "fieldname": "total_customs_charges",
    "fieldtype": "Currency",
    "label": "Total Customs Charges"
@@ -66,12 +61,17 @@
    "fieldname": "grand_total_outlay",
    "fieldtype": "Currency",
    "label": "Grand Total Outlay"
+  },
+  {
+   "fieldname": "total_service_charge",
+   "fieldtype": "Currency",
+   "label": "Total Service Charges"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-09-11 22:35:33.277879",
+ "modified": "2025-09-12 00:49:49.997702",
  "modified_by": "Administrator",
  "module": "Consolidated Shipping",
  "name": "Shipping Quote",

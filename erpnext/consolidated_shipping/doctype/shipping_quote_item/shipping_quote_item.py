@@ -15,7 +15,6 @@ class ShippingQuoteItem(Document):
 		from frappe.types import DF
 
 		cif_value: DF.Currency
-		cif_value_2: DF.Currency
 		description: DF.Data | None
 		duty_amount: DF.Currency
 		duty_rate_percent: DF.Float
@@ -23,7 +22,6 @@ class ShippingQuoteItem(Document):
 		hs_code: DF.Data | None
 		item_total: DF.Currency
 		item_type: DF.Link | None
-		length_2: DF.Float
 		length_cm: DF.Float
 		new_or_used: DF.Literal["New", "Used"]
 		parent: DF.Data
