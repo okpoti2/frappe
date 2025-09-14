@@ -2,6 +2,7 @@
  "actions": [],
  "allow_import": 1,
  "allow_rename": 1,
+ "autoname": "field:hs_code",
  "creation": "2025-09-10 02:10:15.909500",
  "default_view": "List",
  "doctype": "DocType",
@@ -34,7 +35,8 @@
    "fieldname": "hs_code",
    "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "HS Code"
+   "label": "HS Code",
+   "unique": 1
   },
   {
    "fieldname": "item_description",
@@ -129,12 +131,14 @@
   }
  ],
  "grid_page_length": 50,
+ "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-09-11 15:23:12.508656",
+ "modified": "2025-09-14 02:21:49.679481",
  "modified_by": "Administrator",
  "module": "Consolidated Shipping",
  "name": "HS Duty Table",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {
@@ -152,6 +156,7 @@
  ],
  "row_format": "Dynamic",
  "show_name_in_global_search": 1,
+ "show_title_field_in_link": 1,
  "sort_field": "creation",
  "sort_order": "DESC",
  "states": [],

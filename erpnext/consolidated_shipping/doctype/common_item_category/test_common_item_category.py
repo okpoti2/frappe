@@ -13,9 +13,9 @@ IGNORE_TEST_RECORD_DEPENDENCIES = []  # eg. ["User"]
 
 
 
-class IntegrationTestShippingSettingsV2(IntegrationTestCase):
+class IntegrationTestCommonItemCategory(IntegrationTestCase):
 	"""
-	Integration tests for ShippingSettingsV2.
+	Integration tests for CommonItemCategory.
 	Use this class for testing interactions between multiple components.
 	"""
 

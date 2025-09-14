@@ -1,0 +1,156 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-14 01:50:49.101465",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "item_info",
+  "category",
+  "hs_code",
+  "description",
+  "new_or_used",
+  "item_dimensions_section",
+  "length_cm",
+  "width_cm",
+  "height_cm",
+  "volume_m3",
+  "item_costs",
+  "cif_value_usd",
+  "duty_rate",
+  "duty_amount",
+  "service_fee",
+  "estimate_total"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_info",
+   "fieldtype": "Section Break",
+   "label": "Item Info"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "label": "Category",
+   "options": "Common Item Category"
+  },
+  {
+   "fetch_from": "category.hs_code",
+   "fieldname": "hs_code",
+   "fieldtype": "Data",
+   "label": "HS Code"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description"
+  },
+  {
+   "default": "Used",
+   "fieldname": "new_or_used",
+   "fieldtype": "Select",
+   "label": "New/Used",
+   "options": "Used\nNew"
+  },
+  {
+   "fieldname": "item_dimensions_section",
+   "fieldtype": "Section Break",
+   "label": "Item Dimensions"
+  },
+  {
+   "fieldname": "length_cm",
+   "fieldtype": "Float",
+   "label": "Length (cm)",
+   "non_negative": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "width_cm",
+   "fieldtype": "Float",
+   "label": "Width (cm)",
+   "non_negative": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "height_cm",
+   "fieldtype": "Float",
+   "label": "Height (cm)",
+   "non_negative": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "volume_m3",
+   "fieldtype": "Float",
+   "label": "Volume (cubic meter)"
+  },
+  {
+   "fieldname": "item_costs",
+   "fieldtype": "Section Break",
+   "label": "Item Costs"
+  },
+  {
+   "fieldname": "cif_value_usd",
+   "fieldtype": "Currency",
+   "label": "CIF Value (USD)",
+   "non_negative": 1,
+   "options": "USD"
+  },
+  {
+   "fieldname": "duty_rate",
+   "fieldtype": "Float",
+   "label": "Duty Rate %",
+   "non_negative": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "duty_amount",
+   "fieldtype": "Currency",
+   "label": "Duty Amount (USD)",
+   "non_negative": 1,
+   "options": "USD",
+   "precision": "2"
+  },
+  {
+   "fieldname": "service_fee",
+   "fieldtype": "Currency",
+   "label": "Service Fee (USD)",
+   "non_negative": 1,
+   "options": "USD",
+   "precision": "2"
+  },
+  {
+   "fieldname": "estimate_total",
+   "fieldtype": "Currency",
+   "label": "Estimate Total (USD)",
+   "non_negative": 1,
+   "options": "USD",
+   "precision": "2"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-14 04:51:51.664068",
+ "modified_by": "Administrator",
+ "module": "Consolidated Shipping",
+ "name": "Quick Estimate",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -14,6 +14,7 @@ class ShippingSettings(Document):
 	if TYPE_CHECKING:
 		from frappe.types import DF
 
+		default_currency: DF.Data | None
 		default_margin: DF.Float
 		fixed_fee: DF.Currency
 		per_cbm_rate: DF.Currency

@@ -1,0 +1,20 @@
+{
+ "content": null,
+ "creation": "2025-09-14 05:18:39.380725",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "",
+ "idx": 0,
+ "modified": "2025-09-14 05:18:39.380725",
+ "modified_by": "Administrator",
+ "module": "Consolidated Shipping",
+ "name": "shipping-estimator-t",
+ "owner": "Administrator",
+ "page_name": "shipping-estimator-t",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Shipping Estimator Tool"
+}

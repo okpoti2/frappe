@@ -27,5 +27,6 @@ class HSDutyTable(Document):
 		processing_fee_percent: DF.Float
 		vat_percent: DF.Float
 	# end: auto-generated types
+
 	pass
 
