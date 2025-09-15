@@ -5,7 +5,7 @@
  "doctype": "Page",
  "icon": "",
  "idx": 0,
- "modified": "2025-09-14 05:18:39.380725",
+ "modified": "2025-09-15 13:41:33.702102",
  "modified_by": "Administrator",
  "module": "Consolidated Shipping",
  "name": "shipping-estimator-t",
@@ -16,5 +16,5 @@
  "standard": "Yes",
  "style": null,
  "system_page": 0,
- "title": "Shipping Estimator Tool"
+ "title": ""
 }

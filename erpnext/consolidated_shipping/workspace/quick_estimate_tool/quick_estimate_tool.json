@@ -14,10 +14,10 @@
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "Quick Estimate Tool",
- "link_to": "Shipping Estimator",
- "link_type": "Report",
+ "link_to": "shipping-estimator-t",
+ "link_type": "Page",
  "links": [],
- "modified": "2025-09-14 05:03:59.895364",
+ "modified": "2025-09-15 13:38:54.925697",
  "modified_by": "Administrator",
  "module": "Consolidated Shipping",
  "name": "Quick Estimate Tool",
@@ -30,5 +30,5 @@
  "sequence_id": 37.0,
  "shortcuts": [],
  "title": "Quick Estimate Tool",
- "type": "URL"
+ "type": "Link"
 }

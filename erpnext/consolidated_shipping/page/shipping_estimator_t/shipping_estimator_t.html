@@ -1,24 +1,12 @@
 <div class="p-4">
-  <h3>📦 Shipping Estimator Tool</h3>
-  <div class="form-row mb-3">
+  <!-- Items go here -->
+  <div id="items_container"></div>
 
-    <!-- Placeholder div for Frappe Link field -->
-    <div id="category_field"></div>
-
-    <label class="form-label">CIF Value (USD)</label>
-    <input type="number" class="form-control" id="est_cif" placeholder="700">
-
-    <label class="form-label">Volume (m³)</label>
-    <input type="number" step="0.01" class="form-control" id="est_vol" placeholder="0.8">
-
-    <label class="form-label">Condition</label>
-    <select id="est_condition" class="form-control">
-      <option value="Used">Used</option>
-      <option value="New">New</option>
-    </select>
-
-    <button class="btn btn-primary mt-3" id="run_estimate">Run Estimate</button>
+  <div class="mt-2">
+    <button class="btn btn-sm btn-outline-primary" id="add_item">➕ Add Item</button>
+    <button class="btn btn-primary" id="run_estimate">Run Estimate</button>
   </div>
 
+  <!-- Results -->
   <div id="est_result" class="mt-4"></div>
 </div>

@@ -11,6 +11,10 @@ def execute(filters=None):
     hs = frappe.get_doc("HS Duty Table", filters.get("hs_code") or frappe.db.get_value(
         "Common Item Category", filters.get("category"), "hs_code"
     ))
+    if not hs:
+        frappe.log_error(f"Missing HS Code for category {filters.get('category')}", "Estimator Error")
+        return [], [{"hs_code": "", "duty_rate": 0, "duty_amount": 0, 
+                 "service_fee": 0, "estimate_total": 0, "currency": "USD"}]
 
     # decide duty rate
     base_duty = hs.duty_used if filters.get("new_or_used") == "Used" else hs.duty_new
