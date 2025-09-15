@@ -14,25 +14,30 @@ frappe.pages['shipping-estimator-t'].on_page_load = function (wrapper) {
     function addItemRow() {
         let rowId = "item_" + Date.now();
         $("#items_container").append(`
-            <div class="row g-3 mb-2 item-row p-2 border rounded" id="${rowId}">
-                <div class="col-md-4 category_field"></div>
-                <div class="col-md-2">
-                    <input type="number" class="form-control cif" placeholder="CIF (USD)" value="100">
-                </div>
-                <div class="col-md-2">
-                    <input type="number" step="0.01" class="form-control vol" placeholder="Volume m³" value="0.1">
-                </div>
-                <div class="col-md-2">
-                    <select class="form-control condition">
-                        <option value="Used">Used</option>
-                        <option value="New">New</option>
-                    </select>
-                </div>
-                <div class="col-md-2">
-                    <button class="btn btn-sm btn-outline-danger remove_item">✖</button>
-                </div>
-            </div>
-        `);
+    <div class="row g-3 mb-2 item-row p-2 border rounded" id="${rowId}">
+        <div class="col-md-4 category_field">
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">CIF (USD)</label>
+            <input type="number" class="form-control cif" value="100">
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">Volume (m³)</label>
+            <input type="number" step="0.01" class="form-control vol" value="0.1">
+        </div>
+        <div class="col-md-2">
+            <label class="form-label">Condition</label>
+            <select class="form-control condition">
+                <option value="Used">Used</option>
+                <option value="New">New</option>
+            </select>
+        </div>
+        <div class="col-md-2 d-flex align-items-end">
+            <button class="btn btn-sm btn-outline-danger remove_item">✖</button>
+        </div>
+    </div>
+`);
+
 
         // Turn category into Link field and keep reference
         let row = $("#" + rowId);
