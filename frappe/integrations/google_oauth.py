@@ -17,6 +17,7 @@ _SCOPES = {
 _SERVICES = {
 	"contacts": ("people", "v1"),
 	"indexing": ("indexing", "v3"),
+	"drive": ("drive", "v3"),
 }
 _DOMAIN_CALLBACK_METHODS = {
 	"mail": "frappe.email.oauth.authorize_google_access",
